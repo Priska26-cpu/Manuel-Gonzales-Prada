@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IE 7083 Manuel Gonzales Prada – San Borja</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header id="header">
+  <div class="header-inner">
+    <div class="logo-wrap">
+      <div class="logo-img-wrap">
+        <img id="site-logo" src="https://placehold.co/80x80/1a3a6b/ffffff?text=IE+7083" alt="Logo IE 7083" />
+      </div>
+      <div class="logo-text">
+        <span class="logo-title">IE 7083</span>
+        <span class="logo-sub">Manuel Gonzales Prada</span>
+        <span class="logo-loc"><i class="fas fa-map-marker-alt"></i> San Borja – Lima</span>
+      </div>
+    </div>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#niveles">Niveles</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#dashboard" class="btn-dashboard"><i class="fas fa-cog"></i> Admin</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menú"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- ===================== HERO SLIDER ===================== -->
+<section id="inicio" class="slider-section">
+  <div class="slider" id="slider">
+    <div class="slide active" style="background-image:url('https://placehold.co/1600x700/1a3a6b/ffffff?text=Slide+1+-+Bienvenidos')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="slide-badge">Bienvenidos</span>
+        <h1 id="slide-title-0">Formando Líderes del Futuro</h1>
+        <p id="slide-text-0">Educación de calidad con valores, innovación y excelencia académica en el corazón de San Borja.</p>
+        <a href="#nosotros" class="btn-slide">Conoce más</a>
+      </div>
+    </div>
+    <div class="slide" style="background-image:url('https://placehold.co/1600x700/0e5c3a/ffffff?text=Slide+2+-+Educacion')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="slide-badge">Excelencia Académica</span>
+        <h1 id="slide-title-1">Aprendizaje Integral y Significativo</h1>
+        <p id="slide-text-1">Metodologías innovadoras que potencian el pensamiento crítico y la creatividad de nuestros estudiantes.</p>
+        <a href="#niveles" class="btn-slide">Ver Niveles</a>
+      </div>
+    </div>
+    <div class="slide" style="background-image:url('https://placehold.co/1600x700/7b1a1a/ffffff?text=Slide+3+-+Comunidad')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="slide-badge">Comunidad Educativa</span>
+        <h1 id="slide-title-2">Unidos por la Educación</h1>
+        <p id="slide-text-2">Una comunidad comprometida con el desarrollo integral de cada estudiante, familia y docente.</p>
+        <a href="#contacto" class="btn-slide">Contáctanos</a>
+      </div>
+    </div>
+    <div class="slide" style="background-image:url('https://placehold.co/1600x700/1a3a6b/ffffff?text=Slide+4+-+Valores')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="slide-badge">Valores</span>
+        <h1 id="slide-title-3">Ética, Respeto y Excelencia</h1>
+        <p id="slide-text-3">Cultivamos valores sólidos que guían a nuestros estudiantes en cada etapa de su vida académica y personal.</p>
+        <a href="#nosotros" class="btn-slide">Nuestra Misión</a>
+      </div>
+    </div>
+    <div class="slide" style="background-image:url('https://placehold.co/1600x700/2d5a27/ffffff?text=Slide+5+-+Logros')">
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <span class="slide-badge">Logros 2024</span>
+        <h1 id="slide-title-4">Reconocidos por la Excelencia</h1>
+        <p id="slide-text-4">Más de 30 años formando generaciones de peruanos comprometidos con su país y con el mundo.</p>
+        <a href="#galeria" class="btn-slide">Ver Galería</a>
+      </div>
+    </div>
+  </div>
+  <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+  <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+  <div class="slider-dots" id="sliderDots"></div>
+</section>
+
+<!-- ===================== STATS BAR ===================== -->
+<div class="stats-bar">
+  <div class="stat"><i class="fas fa-user-graduate"></i><div><strong>+1200</strong><span>Estudiantes</span></div></div>
+  <div class="stat"><i class="fas fa-chalkboard-teacher"></i><div><strong>+60</strong><span>Docentes</span></div></div>
+  <div class="stat"><i class="fas fa-award"></i><div><strong>30+</strong><span>Años de Trayectoria</span></div></div>
+  <div class="stat"><i class="fas fa-medal"></i><div><strong>Nivel A</strong><span>Acreditación</span></div></div>
+</div>
+
+<!-- ===================== NOSOTROS ===================== -->
+<section id="nosotros" class="section nosotros-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Quiénes Somos</span>
+      <h2>Nuestra Institución</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="nosotros-grid">
+      <div class="nosotros-img-wrap">
+        <img id="nosotros-img" src="https://placehold.co/600x440/1a3a6b/ffffff?text=Foto+Institución" alt="IE 7083 Manuel Gonzales Prada" />
+        <div class="nosotros-badge-float">Desde 1993</div>
+      </div>
+      <div class="nosotros-content">
+        <p class="nosotros-lead">La Institución Educativa 7083 "Manuel Gonzales Prada" es un referente educativo del distrito de San Borja, Lima, comprometida con la formación integral de los estudiantes.</p>
+        <div class="nosotros-cards">
+          <div class="nos-card">
+            <i class="fas fa-bullseye"></i>
+            <div>
+              <h4>Misión</h4>
+              <p>Brindar educación de calidad con enfoque humanístico, científico y tecnológico, formando estudiantes íntegros y competentes.</p>
+            </div>
+          </div>
+          <div class="nos-card">
+            <i class="fas fa-eye"></i>
+            <div>
+              <h4>Visión</h4>
+              <p>Ser una institución educativa líder en la región, reconocida por la excelencia académica y la formación en valores.</p>
+            </div>
+          </div>
+          <div class="nos-card">
+            <i class="fas fa-heart"></i>
+            <div>
+              <h4>Valores</h4>
+              <p>Respeto, responsabilidad, honestidad, solidaridad y excelencia guían cada acción de nuestra comunidad educativa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NIVELES EDUCATIVOS ===================== -->
+<section id="niveles" class="section niveles-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Oferta Educativa</span>
+      <h2>Niveles Educativos</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="niveles-grid">
+      <div class="nivel-card">
+        <div class="nivel-img">
+          <img src="https://placehold.co/400x260/f0a500/ffffff?text=Inicial" alt="Nivel Inicial" />
+          <div class="nivel-overlay"><i class="fas fa-child"></i></div>
+        </div>
+        <div class="nivel-body">
+          <span class="nivel-tag">3 – 5 años</span>
+          <h3>Nivel Inicial</h3>
+          <p>Desarrollamos las bases del aprendizaje mediante el juego, la exploración y la creatividad en un ambiente seguro y estimulante.</p>
+          <ul class="nivel-list">
+            <li><i class="fas fa-check"></i> Psicomotricidad</li>
+            <li><i class="fas fa-check"></i> Lecto-escritura inicial</li>
+            <li><i class="fas fa-check"></i> Valores y convivencia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="nivel-card featured">
+        <div class="nivel-img">
+          <img src="https://placehold.co/400x260/1a3a6b/ffffff?text=Primaria" alt="Nivel Primaria" />
+          <div class="nivel-overlay"><i class="fas fa-book-open"></i></div>
+        </div>
+        <div class="nivel-body">
+          <span class="nivel-tag">6 – 11 años</span>
+          <h3>Nivel Primaria</h3>
+          <p>Formamos pensadores críticos con sólidas bases en matemáticas, comunicación, ciencias y ciudadanía digital.</p>
+          <ul class="nivel-list">
+            <li><i class="fas fa-check"></i> Matemática y Comunicación</li>
+            <li><i class="fas fa-check"></i> Inglés desde 1° grado</li>
+            <li><i class="fas fa-check"></i> Talleres extracurriculares</li>
+          </ul>
+        </div>
+        <div class="nivel-popular">⭐ Principal</div>
+      </div>
+      <div class="nivel-card">
+        <div class="nivel-img">
+          <img src="https://placehold.co/400x260/0e5c3a/ffffff?text=Secundaria" alt="Nivel Secundaria" />
+          <div class="nivel-overlay"><i class="fas fa-graduation-cap"></i></div>
+        </div>
+        <div class="nivel-body">
+          <span class="nivel-tag">12 – 17 años</span>
+          <h3>Nivel Secundaria</h3>
+          <p>Preparamos jóvenes líderes para el ingreso universitario y la vida profesional con formación humanística y científica.</p>
+          <ul class="nivel-list">
+            <li><i class="fas fa-check"></i> Preuniversitaria integrada</li>
+            <li><i class="fas fa-check"></i> Laboratorios equipados</li>
+            <li><i class="fas fa-check"></i> Orientación vocacional</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALERÍA ===================== -->
+<section id="galeria" class="section galeria-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Nuestros Momentos</span>
+      <h2>Galería de Fotos</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="galeria-grid" id="galeria-grid">
+      <div class="gal-item large">
+        <img src="https://placehold.co/700x440/1a3a6b/ffffff?text=Actividad+Escolar+1" alt="Actividad Escolar 1" />
+        <div class="gal-caption">Ceremonia de Graduación 2024</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://placehold.co/400x280/0e5c3a/ffffff?text=Deporte+Escolar" alt="Deporte" />
+        <div class="gal-caption">Olimpiadas Escolares</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://placehold.co/400x280/7b1a1a/ffffff?text=Arte+y+Cultura" alt="Arte" />
+        <div class="gal-caption">Festival de Arte</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://placehold.co/400x280/f0a500/1a3a6b?text=Ciencia+Escolar" alt="Ciencia" />
+        <div class="gal-caption">Feria de Ciencias</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://placehold.co/400x280/2d5a27/ffffff?text=Danzas+Folklóricas" alt="Danza" />
+        <div class="gal-caption">Danzas Folklóricas</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://placehold.co/400x280/1a3a6b/f0a500?text=Día+del+Logro" alt="Logro" />
+        <div class="gal-caption">Día del Logro</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACTO ===================== -->
+<section id="contacto" class="section contacto-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Estamos aquí</span>
+      <h2>Información de Contacto</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="contacto-grid">
+      <div class="contacto-info">
+        <div class="contact-card"><i class="fas fa-map-marker-alt"></i><div><h4>Dirección</h4><p>Jr. Santa Cruz 150, San Borja, Lima – Perú</p></div></div>
+        <div class="contact-card"><i class="fas fa-phone-alt"></i><div><h4>Teléfono</h4><p>(01) 476-0000</p></div></div>
+        <div class="contact-card"><i class="fas fa-envelope"></i><div><h4>Correo Electrónico</h4><p>ie7083mgp@minedu.gob.pe</p></div></div>
+        <div class="contact-card"><i class="fas fa-clock"></i><div><h4>Horario de Atención</h4><p>Lunes a Viernes: 7:30 am – 4:00 pm</p></div></div>
+        <div class="contact-social">
+          <a href="#" class="social-btn fb"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn yt"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn wa"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="contacto-form">
+        <h3>Envíanos un Mensaje</h3>
+        <form id="contact-form" onsubmit="handleContactForm(event)">
+          <input type="text" placeholder="Tu nombre completo" required />
+          <input type="email" placeholder="Correo electrónico" required />
+          <input type="text" placeholder="Asunto" />
+          <textarea rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+          <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Enviar Mensaje</button>
+        </form>
+      </div>
+    </div>
+    <div class="mapa-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.8!2d-76.9988!3d-12.0973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDA1JzUwLjMiUyA3NsKwNTknNTUuNyJX!5e0!3m2!1ses!2spe!4v1680000000000" allowfullscreen="" loading="lazy" title="Ubicación IE 7083"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-col brand">
+      <img id="footer-logo" src="https://placehold.co/70x70/ffffff/1a3a6b?text=IE" alt="Logo" />
+      <h3>IE 7083 "Manuel Gonzales Prada"</h3>
+      <p>Formando ciudadanos íntegros y competentes para un Perú mejor desde 1993.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Accesos Rápidos</h4>
+      <ul>
+        <li><a href="#inicio"><i class="fas fa-angle-right"></i> Inicio</a></li>
+        <li><a href="#nosotros"><i class="fas fa-angle-right"></i> Nosotros</a></li>
+        <li><a href="#niveles"><i class="fas fa-angle-right"></i> Niveles Educativos</a></li>
+        <li><a href="#galeria"><i class="fas fa-angle-right"></i> Galería</a></li>
+        <li><a href="#contacto"><i class="fas fa-angle-right"></i> Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Niveles</h4>
+      <ul>
+        <li><a href="#niveles"><i class="fas fa-angle-right"></i> Nivel Inicial</a></li>
+        <li><a href="#niveles"><i class="fas fa-angle-right"></i> Nivel Primaria</a></li>
+        <li><a href="#niveles"><i class="fas fa-angle-right"></i> Nivel Secundaria</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Ubicación</h4>
+      <p><i class="fas fa-map-marker-alt"></i> Jr. Santa Cruz 150,<br>San Borja, Lima – Perú</p>
+      <p><i class="fas fa-phone-alt"></i> (01) 476-0000</p>
+      <p><i class="fas fa-envelope"></i> ie7083mgp@minedu.gob.pe</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 IE 7083 "Manuel Gonzales Prada" – San Borja. Todos los derechos reservados.</p>
+    <p>Sitio web diseñado para la comunidad educativa</p>
+  </div>
+</footer>
+
+<!-- ===================== DASHBOARD ===================== -->
+<section id="dashboard" class="section dashboard-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Panel de Control</span>
+      <h2><i class="fas fa-cog"></i> Dashboard Administrativo</h2>
+      <div class="divider"></div>
+      <p class="dash-intro">Modifica el contenido de la página sin necesidad de editar el código.</p>
+    </div>
+
+    <div class="dash-tabs">
+      <button class="dash-tab active" onclick="showTab('tab-logo')"><i class="fas fa-image"></i> Logo</button>
+      <button class="dash-tab" onclick="showTab('tab-slides')"><i class="fas fa-film"></i> Slides</button>
+      <button class="dash-tab" onclick="showTab('tab-nosotros')"><i class="fas fa-school"></i> Nosotros</button>
+      <button class="dash-tab" onclick="showTab('tab-galeria')"><i class="fas fa-photo-video"></i> Galería</button>
+    </div>
+
+    <!-- TAB: LOGO -->
+    <div class="dash-panel active" id="tab-logo">
+      <h3><i class="fas fa-image"></i> Cambiar Logo</h3>
+      <div class="dash-form-group">
+        <label>Logo del encabezado (URL de imagen)</label>
+        <div class="dash-input-row">
+          <input type="text" id="input-logo" placeholder="https://...tu-logo.png" />
+          <button onclick="changeLogo()">Aplicar</button>
+        </div>
+        <label class="upload-label">O sube una imagen:
+          <input type="file" accept="image/*" onchange="uploadLogo(this)" />
+        </label>
+        <div class="dash-preview"><img id="logo-preview" src="https://placehold.co/80x80/1a3a6b/ffffff?text=IE+7083" alt="Vista previa logo" /></div>
+      </div>
+    </div>
+
+    <!-- TAB: SLIDES -->
+    <div class="dash-panel" id="tab-slides">
+      <h3><i class="fas fa-film"></i> Editar Slides</h3>
+      <div class="slides-editor" id="slides-editor">
+        <!-- Generated by JS -->
+      </div>
+    </div>
+
+    <!-- TAB: NOSOTROS -->
+    <div class="dash-panel" id="tab-nosotros">
+      <h3><i class="fas fa-school"></i> Editar Sección Nosotros</h3>
+      <div class="dash-form-group">
+        <label>Imagen de Nosotros (URL)</label>
+        <div class="dash-input-row">
+          <input type="text" id="input-nosotros-img" placeholder="https://...imagen.jpg" />
+          <button onclick="changeNosotrosImg()">Aplicar</button>
+        </div>
+        <label class="upload-label">O sube una imagen:
+          <input type="file" accept="image/*" onchange="uploadNosotrosImg(this)" />
+        </label>
+        <div class="dash-preview"><img id="nosotros-preview" src="https://placehold.co/600x440/1a3a6b/ffffff?text=Foto+Institución" alt="Vista previa" /></div>
+      </div>
+    </div>
+
+    <!-- TAB: GALERÍA -->
+    <div class="dash-panel" id="tab-galeria">
+      <h3><i class="fas fa-photo-video"></i> Editar Galería de Fotos</h3>
+      <div id="galeria-editor"></div>
+      <div class="dash-form-group" style="margin-top:1.5rem">
+        <h4><i class="fas fa-plus-circle"></i> Agregar nueva foto</h4>
+        <input type="text" id="new-gal-url" placeholder="URL de la imagen" />
+        <input type="text" id="new-gal-caption" placeholder="Título de la foto" style="margin-top:.5rem" />
+        <button onclick="addGalleryItem()" style="margin-top:.5rem">Agregar foto</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+// ===== SLIDER =====
+const slides = document.querySelectorAll('.slide');
+const dotsContainer = document.getElementById('sliderDots');
+let currentSlide = 0, sliderTimer;
+
+slides.forEach((_, i) => {
+  const dot = document.createElement('button');
+  dot.className = 'dot' + (i === 0 ? ' active' : '');
+  dot.setAttribute('aria-label', 'Slide ' + (i+1));
+  dot.onclick = () => goToSlide(i);
+  dotsContainer.appendChild(dot);
+});
+
+function goToSlide(n) {
+  slides[currentSlide].classList.remove('active');
+  dotsContainer.children[currentSlide].classList.remove('active');
+  currentSlide = (n + slides.length) % slides.length;
+  slides[currentSlide].classList.add('active');
+  dotsContainer.children[currentSlide].classList.add('active');
+  resetTimer();
+}
+
+function resetTimer() {
+  clearInterval(sliderTimer);
+  sliderTimer = setInterval(() => goToSlide(currentSlide + 1), 5000);
+}
+
+document.getElementById('prevBtn').onclick = () => goToSlide(currentSlide - 1);
+document.getElementById('nextBtn').onclick = () => goToSlide(currentSlide + 1);
+sliderTimer = setInterval(() => goToSlide(currentSlide + 1), 5000);
+
+// ===== HAMBURGER =====
+document.getElementById('hamburger').onclick = () => {
+  document.getElementById('main-nav').classList.toggle('open');
+};
+
+// ===== STICKY HEADER =====
+window.addEventListener('scroll', () => {
+  document.getElementById('header').classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ===== SMOOTH SCROLL =====
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+    document.getElementById('main-nav').classList.remove('open');
+  });
+});
+
+// ===== CONTACT FORM =====
+function handleContactForm(e) {
+  e.preventDefault();
+  showToast('¡Mensaje enviado correctamente!');
+  e.target.reset();
+}
+
+// ===== TOAST =====
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// ===== DASHBOARD TABS =====
+function showTab(id) {
+  document.querySelectorAll('.dash-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.dash-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+
+// ===== LOGO CHANGE =====
+function changeLogo() {
+  const url = document.getElementById('input-logo').value.trim();
+  if (!url) return;
+  document.getElementById('site-logo').src = url;
+  document.getElementById('logo-preview').src = url;
+  document.getElementById('footer-logo').src = url;
+  showToast('Logo actualizado.');
+}
+function uploadLogo(input) {
+  const file = input.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    document.getElementById('site-logo').src = e.target.result;
+    document.getElementById('footer-logo').src = e.target.result;
+    document.getElementById('logo-preview').src = e.target.result;
+    showToast('Logo cargado desde archivo.');
+  };
+  reader.readAsDataURL(file);
+}
+
+// ===== SLIDE EDITOR =====
+const slideData = [
+  { title: 'Formando Líderes del Futuro', text: 'Educación de calidad con valores, innovación y excelencia académica en el corazón de San Borja.', img: 'https://placehold.co/1600x700/1a3a6b/ffffff?text=Slide+1+-+Bienvenidos' },
+  { title: 'Aprendizaje Integral y Significativo', text: 'Metodologías innovadoras que potencian el pensamiento crítico y la creatividad de nuestros estudiantes.', img: 'https://placehold.co/1600x700/0e5c3a/ffffff?text=Slide+2+-+Educacion' },
+  { title: 'Unidos por la Educación', text: 'Una comunidad comprometida con el desarrollo integral de cada estudiante, familia y docente.', img: 'https://placehold.co/1600x700/7b1a1a/ffffff?text=Slide+3+-+Comunidad' },
+  { title: 'Ética, Respeto y Excelencia', text: 'Cultivamos valores sólidos que guían a nuestros estudiantes en cada etapa de su vida académica y personal.', img: 'https://placehold.co/1600x700/1a3a6b/ffffff?text=Slide+4+-+Valores' },
+  { title: 'Reconocidos por la Excelencia', text: 'Más de 30 años formando generaciones de peruanos comprometidos con su país y con el mundo.', img: 'https://placehold.co/1600x700/2d5a27/ffffff?text=Slide+5+-+Logros' }
+];
+
+function buildSlideEditor() {
+  const el = document.getElementById('slides-editor');
+  el.innerHTML = slideData.map((s, i) => `
+    <div class="slide-editor-card">
+      <div class="slide-ed-header">
+        <strong>Slide ${i+1}</strong>
+        <img src="${s.img}" class="slide-thumb" id="thumb-${i}" alt="Slide ${i+1}" />
+      </div>
+      <label>Título</label>
+      <input type="text" id="st-${i}" value="${s.title}" />
+      <label>Texto</label>
+      <textarea rows="2" id="sx-${i}">${s.text}</textarea>
+      <label>Imagen (URL)</label>
+      <div class="dash-input-row">
+        <input type="text" id="si-${i}" value="${s.img}" placeholder="https://...imagen.jpg" />
+        <button onclick="applySlide(${i})">Guardar</button>
+      </div>
+      <label class="upload-label" style="margin-top:.4rem">O sube imagen:
+        <input type="file" accept="image/*" onchange="uploadSlideImg(this,${i})" />
+      </label>
+    </div>
+  `).join('');
+}
+
+function applySlide(i) {
+  const title = document.getElementById('st-' + i).value;
+  const text  = document.getElementById('sx-' + i).value;
+  const img   = document.getElementById('si-' + i).value.trim();
+  slideData[i] = { title, text, img };
+  document.getElementById('slide-title-' + i).textContent = title;
+  document.getElementById('slide-text-' + i).textContent  = text;
+  if (img) {
+    slides[i].style.backgroundImage = `url('${img}')`;
+    document.getElementById('thumb-' + i).src = img;
+  }
+  showToast(`Slide ${i+1} actualizado.`);
+}
+
+function uploadSlideImg(input, i) {
+  const file = input.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    slides[i].style.backgroundImage = `url('${e.target.result}')`;
+    document.getElementById('thumb-' + i).src = e.target.result;
+    document.getElementById('si-' + i).value = e.target.result;
+    slideData[i].img = e.target.result;
+    showToast(`Imagen del slide ${i+1} cargada.`);
+  };
+  reader.readAsDataURL(file);
+}
+
+buildSlideEditor();
+
+// ===== NOSOTROS IMAGE =====
+function changeNosotrosImg() {
+  const url = document.getElementById('input-nosotros-img').value.trim();
+  if (!url) return;
+  document.getElementById('nosotros-img').src = url;
+  document.getElementById('nosotros-preview').src = url;
+  showToast('Imagen de Nosotros actualizada.');
+}
+function uploadNosotrosImg(input) {
+  const file = input.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    document.getElementById('nosotros-img').src = e.target.result;
+    document.getElementById('nosotros-preview').src = e.target.result;
+    showToast('Imagen cargada.');
+  };
+  reader.readAsDataURL(file);
+}
+
+// ===== GALLERY EDITOR =====
+const galleryData = [
+  { src: 'https://placehold.co/700x440/1a3a6b/ffffff?text=Actividad+Escolar+1', caption: 'Ceremonia de Graduación 2024', large: true },
+  { src: 'https://placehold.co/400x280/0e5c3a/ffffff?text=Deporte+Escolar', caption: 'Olimpiadas Escolares' },
+  { src: 'https://placehold.co/400x280/7b1a1a/ffffff?text=Arte+y+Cultura', caption: 'Festival de Arte' },
+  { src: 'https://placehold.co/400x280/f0a500/1a3a6b?text=Ciencia+Escolar', caption: 'Feria de Ciencias' },
+  { src: 'https://placehold.co/400x280/2d5a27/ffffff?text=Danzas+Folklóricas', caption: 'Danzas Folklóricas' },
+  { src: 'https://placehold.co/400x280/1a3a6b/f0a500?text=Día+del+Logro', caption: 'Día del Logro' },
+];
+
+function buildGalleryEditor() {
+  const el = document.getElementById('galeria-editor');
+  el.innerHTML = galleryData.map((g, i) => `
+    <div class="gal-ed-row">
+      <img src="${g.src}" class="gal-ed-thumb" id="gal-thumb-${i}" alt="Foto ${i+1}" />
+      <div class="gal-ed-fields">
+        <input type="text" id="gal-url-${i}" value="${g.src}" placeholder="URL imagen" />
+        <input type="text" id="gal-cap-${i}" value="${g.caption}" placeholder="Título" />
+        <div style="display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.4rem">
+          <button onclick="applyGalleryItem(${i})">Guardar</button>
+          <label class="upload-label" style="margin:0">Subir imagen
+            <input type="file" accept="image/*" onchange="uploadGalleryItem(this,${i})" />
+          </label>
+          <button class="btn-danger" onclick="removeGalleryItem(${i})"><i class="fas fa-trash"></i></button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function applyGalleryItem(i) {
+  const src = document.getElementById('gal-url-' + i).value.trim();
+  const cap = document.getElementById('gal-cap-' + i).value;
+  if (src) { galleryData[i].src = src; document.getElementById('gal-thumb-' + i).src = src; }
+  galleryData[i].caption = cap;
+  renderGallery();
+  showToast('Galería actualizada.');
+}
+
+function uploadGalleryItem(input, i) {
+  const file = input.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    galleryData[i].src = e.target.result;
+    document.getElementById('gal-thumb-' + i).src = e.target.result;
+    renderGallery();
+    showToast('Imagen de galería actualizada.');
+  };
+  reader.readAsDataURL(file);
+}
+
+function removeGalleryItem(i) {
+  galleryData.splice(i, 1);
+  renderGallery();
+  buildGalleryEditor();
+  showToast('Foto eliminada.');
+}
+
+function addGalleryItem() {
+  const url = document.getElementById('new-gal-url').value.trim();
+  const cap = document.getElementById('new-gal-caption').value || 'Nueva foto';
+  if (!url) return showToast('Ingresa una URL de imagen.');
+  galleryData.push({ src: url, caption: cap });
+  renderGallery();
+  buildGalleryEditor();
+  document.getElementById('new-gal-url').value = '';
+  document.getElementById('new-gal-caption').value = '';
+  showToast('Foto agregada a la galería.');
+}
+
+function renderGallery() {
+  const grid = document.getElementById('galeria-grid');
+  grid.innerHTML = galleryData.map((g, i) => `
+    <div class="gal-item${g.large ? ' large' : ''}">
+      <img src="${g.src}" alt="${g.caption}" />
+      <div class="gal-caption">${g.caption}</div>
+    </div>
+  `).join('');
+}
+
+buildGalleryEditor();
+
+// ===== INTERSECTION OBSERVER =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.nivel-card, .nos-card, .gal-item, .contact-card').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
